@@ -1,7 +1,7 @@
 Welcome to the test1 wiki!
 
-```ruby
+    ```ruby
   def
     puts 'bar'
   end
-```
+    ```
